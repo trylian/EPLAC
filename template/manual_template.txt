@@ -1,0 +1,4 @@
+Judge whether the Premise supports or attacks the argumentative viewpoint of the Claim. Premise: {"placeholder": "text_b"},Claim: {"placeholder": "text_a"}. The Premise {"mask"}the Claim
+Judge whether the Premise supports or attacks the argumentative viewpoint of the Claim. Premise: {"placeholder": "text_a"},Claim: {"placeholder": "text_b"}. Their relationship is {"mask"}
+Determine the relationship between the following two sentences(output only "supports" or "attacks").Sentence1:{"placeholder": "text_a"},sentence2: {"placeholder": "text_b"}. Their relationship is {"mask"}
+Argumentation relation classifi-cation(ARC)classifies the AR types(Support,Attack)between AC pair.AC1：{"placeholder": "text_b"},AC2：{"placeholder": "text_a"}, AC1 is {"mask"} AC2.
