@@ -48,7 +48,7 @@ The above scripts will generate processed data in `/myutil/aaec/` and `.myutil/a
 
 
 ## Training and Evaluating
-Run `python3  ./prompt_finetune.py`
+python   ./prompt_finetune.py    --project_root ./ --logs_root ./output/ --off_line_model_dir ./LLM/bert-base-uncased --data_dir ./data/ --seed 0 --model bert --model_name bert-base-uncased --verbalizer_type manual_add --template_id 0 --gpu_num 0 --num_epochs 16 --no_ckpt False --last_ckpt
 
 
 ## Citation
